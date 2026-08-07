@@ -6,11 +6,24 @@ A new Flutter project.
 
 This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+# TaskFlow - Flutter To Do App
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+A modern To-Do application built with Flutter.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+
+- User Authentication
+- Create Tasks
+- Update Tasks
+- Delete Tasks
+- Task Completion Tracking
+- Calendar View
+- Local Storage using Hive
+- Firebase Integration
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Firebase
+- Hive Database
